@@ -1,0 +1,103 @@
+{
+  "format": "FIN/2",
+  "category": "stocks",
+  "days": 90,
+  "language": "en",
+  "summary": "Prices are the last completed regular close (Dec 30, 2026), and Yahoo and CNBC agree on them. All three stocks are far below their 2026 highs even though revenue keeps growing. NVIDIA: revenue doubled and the stock trades at a low multiple, so the call is up. Oracle: growth is strong, but debt and reliance on OpenAI offset it, so the call is neutral. Ondas: revenue jumped, but losses and repeated share issuance are heavy, so the call is down. These are research calls, not personal advice.",
+  "rows": [
+    {
+      "id": "NVDA",
+      "referenceUSD": 136.67,
+      "observedUTC": "2026-12-30T21:00:00Z",
+      "targetUTC": "2027-03-30T20:00:00Z",
+      "sentiment": "BUY",
+      "view": "up",
+      "reason": "Q3 FY27 revenue rose 103% YoY at a 66.9% operating margin, and Q4 guidance is $130B. The shares sit 44% below the 52-week high at about 14.5x trailing EPS (CNBC), so the drawdown prices in more risk than the reported results show.",
+      "risk": "Congressional and export-control scrutiny over China, questions about governance and internal controls, and an AI capex slowdown.",
+      "invalidation": "Late-February FY27 Q4 revenue below the $126.1B low end of guidance, or a weak FY28 outlook.",
+      "upside": "A beat and raise at the ~Feb 23, 2027 report, or China sales resuming, re-rates the shares toward their pre-October levels.",
+      "downside": "The AI-trade selloff spreads further and the stock retests the $118.25 52-week low.",
+      "dissent": "A low P/E can mean earnings are peaking: distributor cancellations and the risk of customers cutting capex argue that the multiple is fair.",
+      "sources": [
+        "https://finance.yahoo.com/quote/NVDA/history/",
+        "https://www.cnbc.com/quotes/NVDA",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+        "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
+        "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-31-2026/"
+      ],
+      "news": {
+        "headline": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+        "publishedUTC": "2026-12-15T16:20:34Z",
+        "source": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
+      },
+      "metrics": [
+        {"label": "Latest quarterly revenue", "value": "$115.844 billion USD", "period": "Q3 FY2027 (quarter ended 2026-10-25)", "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"},
+        {"label": "Revenue YoY change", "value": "+103.2% (vs $57.006 billion USD)", "period": "Q3 FY2027 vs Q3 FY2026", "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"},
+        {"label": "GAAP operating margin", "value": "66.9% ($77.520 billion USD operating income)", "period": "Q3 FY2027 (quarter ended 2026-10-25)", "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"}
+      ]
+    },
+    {
+      "id": "ONDS",
+      "referenceUSD": 4.89,
+      "observedUTC": "2026-12-30T21:00:00Z",
+      "targetUTC": "2027-03-30T20:00:00Z",
+      "sentiment": "SELL",
+      "view": "down",
+      "reason": "Revenue grew about 16.6x YoY, but the Q3 operating margin was -113%. Repeated 8-K unregistered equity sales and a reported $919M warrant liability point to ongoing dilution. With beta 3.27 and a weak drone sector, downside outweighs the contract news.",
+      "risk": "Short squeeze or rerating on defense contract wins; reported $835M backlog and $1.1B 2027 revenue target.",
+      "invalidation": "The ~Mar 23, 2027 Q4 report shows operating losses narrowing sharply with no new share issuance.",
+      "upside": "New counter-drone orders and acquisitions such as Aran Defense turn the backlog into revenue faster than expected.",
+      "downside": "More issuance and widening losses push the stock back toward the $3.48 52-week low.",
+      "dissent": "Revenue is ramping very fast. The losses may partly be acquisition and warrant-accounting items rather than core cash burn, which this research did not verify.",
+      "sources": [
+        "https://finance.yahoo.com/quote/ONDS/history/",
+        "https://www.cnbc.com/quotes/ONDS",
+        "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm",
+        "https://247wallst.com/investing/2026/12/28/ondas-is-up-18-in-a-week-but-still-down-49-this-year-after-winning-a-counter-drone-contract-can-onds-hit-6-by-2027/"
+      ],
+      "news": {
+        "headline": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract",
+        "publishedUTC": "2026-12-28T19:52:14Z",
+        "source": "https://247wallst.com/investing/2026/12/28/ondas-is-up-18-in-a-week-but-still-down-49-this-year-after-winning-a-counter-drone-contract-can-onds-hit-6-by-2027/"
+      },
+      "metrics": [
+        {"label": "Latest quarterly revenue", "value": "$167.489 million USD", "period": "Q3 2026 (quarter ended 2026-09-30)", "source": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"},
+        {"label": "Revenue YoY change", "value": "+1558.6% (vs $10.098 million USD)", "period": "Q3 2026 vs Q3 2025", "source": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"},
+        {"label": "GAAP operating margin", "value": "-113.1% (-$189.506 million USD operating loss)", "period": "Q3 2026 (quarter ended 2026-09-30)", "source": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"}
+      ]
+    },
+    {
+      "id": "ORCL",
+      "referenceUSD": 113.42,
+      "observedUTC": "2026-12-30T21:00:00Z",
+      "targetUTC": "2027-03-30T20:00:00Z",
+      "sentiment": "HOLD",
+      "view": "flat",
+      "reason": "Fiscal Q2 beat (revenue up 37.6% YoY, 33.6% operating margin, 36-40% growth guided), and the stock is 55% below its high. Debt/equity of about 179% and OpenAI concentration offset that. The evidence on both sides is substantial and balanced, not missing.",
+      "risk": "AI customer concentration (OpenAI), debt-funded data-center buildout, and credit-market stress.",
+      "invalidation": "A clear guidance raise and narrowing financing worries at the ~Mar 8, 2027 report (upside), or a cut to the FY27 >$90B revenue target (downside).",
+      "upside": "Analyst targets of $215-$270 (CNBC-cited) suggest a rerating if worries about funding AI capex ease.",
+      "downside": "Doubts about counterparties or financing push the shares toward the $92.27 52-week low.",
+      "dissent": "Bulls (Wells Fargo, Citi) say the shares are severely detached from fundamentals and call it a BUY.",
+      "sources": [
+        "https://finance.yahoo.com/quote/ORCL/history/",
+        "https://www.cnbc.com/quotes/ORCL",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+        "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html"
+      ],
+      "news": {
+        "headline": "Oracle earnings beat the Street. What analysts are saying",
+        "publishedUTC": "2026-12-15T12:42:39Z",
+        "source": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html"
+      },
+      "metrics": [
+        {"label": "Latest quarterly revenue", "value": "$22.089 billion USD", "period": "Q2 FY2027 (quarter ended 2026-11-30)", "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"},
+        {"label": "Revenue YoY change", "value": "+37.6% (vs $16.058 billion USD)", "period": "Q2 FY2027 vs Q2 FY2026", "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"},
+        {"label": "GAAP operating margin", "value": "33.6% ($7.430 billion USD operating income)", "period": "Q2 FY2027 (quarter ended 2026-11-30)", "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"}
+      ]
+    }
+  ]
+}
